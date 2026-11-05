@@ -1,6 +1,6 @@
 <div align="center">
 
-  <samp>ABNORMARITY / PERSONAL ARCHIVE</samp>
+  <samp>MARA's PERSONAL ARCHIVE</samp>
 
   # `(„• ֊ •„)`
 
@@ -16,6 +16,7 @@
 
 ### `01 / whoami`
 IDN jhs student, studying grade 5 in Algonova. manifesting for PTN <3
+usually nengok if you call me mar
 
 ### `02 / currently running`
 
