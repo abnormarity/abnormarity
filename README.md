@@ -21,14 +21,11 @@ usually nengok if you call me mar
 ### `02 / currently running`
 
 - designing webs & apps
-- getting better at Python, JavaScript & C#
 - experimenting with computer vision
-- making things because they look cool
-- debugging
 
 ### `03 / i've touched`
 
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,c++)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,c#)](https://skillicons.dev)
 
 ### `04 / developer log`
 
