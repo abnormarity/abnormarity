@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.jpeg" width="70%" />
+</p>
+
 <div align="center">
 
   # hi, i'm Mara! `(„• ֊ •„)`
