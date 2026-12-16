@@ -26,9 +26,9 @@ usually nengok if you call me mar
 - making things because they look cool
 - debugging
 
-### `03 / langs i've touched`
+### `03 / i've touched`
 
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,arduino)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,c#)](https://skillicons.dev)
 
 ### `04 / developer log`
 
