@@ -17,7 +17,7 @@
 ---
 
 IDN jhs student, studying grade 5 in Algonova. manifesting for PTN <3
-usually nengok if you call me mar
+still a rookie
 
 ### i've touched
 
