@@ -28,11 +28,13 @@ usually nengok if you call me mar
 
 ### `03 / langs i've touched`
 
-![Python](https://img.shields.io/badge/Python-111511?style=flat-square&logo=python&logoColor=83b891)
-![JavaScript](https://img.shields.io/badge/JavaScript-111511?style=flat-square&logo=javascript&logoColor=83b891)
-![C Sharp](https://img.shields.io/badge/C%23-111511?style=flat-square&logo=csharp&logoColor=83b891)
-![Git](https://img.shields.io/badge/Git-111511?style=flat-square&logo=git&logoColor=83b891)
-![VS Code](https://img.shields.io/badge/VS_Code-111511?style=flat-square&logo=visualstudiocode&logoColor=83b891)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
 
 ### `04 / developer log`
 
