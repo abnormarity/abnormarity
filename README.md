@@ -28,7 +28,7 @@ usually nengok if you call me mar
 
 ### `03 / i've touched`
 
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,csharp)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,c++)](https://skillicons.dev)
 
 ### `04 / developer log`
 
