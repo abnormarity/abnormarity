@@ -6,7 +6,7 @@
 
   <br>
 
-  <img src="https://img.shields.io/badge/status-coding%20(nangis)-83b891?style=flat-square&labelColor=111511" alt="Current status">
+  <img src="https://img.shields.io/badge/status-coding%20(nangis)-ad80a7?style=flat-square&labelColor=111511" alt="Current status">
 
 </div>
 
